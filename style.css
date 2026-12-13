@@ -232,3 +232,11 @@ section {
     .section-title { font-size: 2rem; }
     .next-website-container { justify-content: center; padding-right: 0; }
 }
+
+/* PAKSA NAMA JADI MERAH DAN UKURANNYA SAMA BESAR */
+.hero-content h1 .highlight {
+    color: #ff0000 !important; /* Warna Merah */
+    font-size: inherit !important; /* Memaksa ukuran font ikut besar seperti H1 */
+    font-weight: inherit !important;
+    text-shadow: 0 0 20px rgba(255, 0, 0, 0.6) !important; 
+}
