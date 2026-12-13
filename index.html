@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Baru</title>
+    <style>
+        /* CSS untuk halaman baru */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            /* Background hitam pekat */
+            background-color: #000000;
+            /* Menggunakan Flexbox agar teks berada tepat di tengah layar */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        h1 {
+            /* Tulisan warna merah menyala */
+            color: #ff0000;
+            font-size: 4rem;
+            font-weight: 700;
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.5); /* Efek cahaya merah */
+            animation: pulse 2s infinite; /* Animasi berdenyut */
+        }
+
+        /* Animasi agar tulisan sedikit membesar-mengecil */
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.05); opacity: 1; }
+        }
+
+        /* Agar ukuran tulisan pas di HP */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome home, 521.</h1>
+
+</body>
+</html>
