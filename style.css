@@ -121,7 +121,7 @@ section {
 .about-text h3 { 
     font-size: 1.8rem; 
     margin-bottom: 1rem; 
-    color: var(--primary); 
+    color: #FF0000; 
 }
 
 .about-text p { 
