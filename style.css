@@ -50,20 +50,6 @@ html, body {
     z-index: 10; 
 }
 
-/* 1. Bagian "Halo, My Name is" (Merah) */
-.hero-content h1 { 
-    font-size: 3rem; 
-    margin-bottom: 1rem; 
-    color: #ff0000 !important; /* Merah */
-    text-shadow: 2px 2px 5px rgba(0,0,0,0.8); 
-}
-
-/* 2. Bagian Nama (Biru agak keunguan) */
-.highlight { 
-    color: #ff0000 !important; /* Ubah jadi merah */
-    text-shadow: 0 0 20px rgba(255, 0, 0, 0.6) !important; /* Efek cahaya merah */
-}
-
 .hero-content p { 
     max-width: 600px; 
     margin: 0 auto 2rem; 
